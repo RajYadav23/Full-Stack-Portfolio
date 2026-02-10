@@ -6,7 +6,7 @@ const education = [
     institution: 'Lovely Professional University',
     location: 'Punjab, India',
     period: 'Aug 2023 – Present',
-    details: 'CGPA: 6.0',
+    details: 'CGPA: 7.0',
   },
   {
     degree: 'Diploma in Engineering',
