@@ -8,8 +8,8 @@ const projects = [
     description:
       'Modern responsive portfolio built with Next.js and Tailwind CSS showcasing projects, skills, and resume. Includes animations, dark mode, optimized performance, and professional UI/UX.',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-    github: 'https://github.com/your-username/portfolio',
-    demo: '#',
+    github: 'https://github.com/RajYadav23/Full-Stack-Portfolio',
+    demo: 'https://full-stack-portfolio1.vercel.app/',
     date: '2026',
   },
 
